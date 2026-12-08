@@ -57,11 +57,11 @@ const nextConfig = {
             key: "Content-Security-Policy",
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://www.youtube.com https://s.ytimg.com https://cdn.livechatinc.com https://api.livechatinc.com https://*.tctm.co https://*.calltrackingmetrics.com https://googleads.g.doubleclick.net https://www.googleadservices.com",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://www.youtube.com https://s.ytimg.com https://cdn.livechatinc.com https://api.livechatinc.com https://*.tctm.co https://*.calltrackingmetrics.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://ingest.promptwatch.com",
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               "img-src 'self' data: https: blob:",
               "font-src 'self' https://fonts.gstatic.com data:",
-              "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.google.com https://www.googleadservices.com https://api.desertrecoverycenters.com https://challenges.cloudflare.com https://api.livechatinc.com https://cdn.livechatinc.com wss://*.livechatinc.com https://*.tctm.co https://*.calltrackingmetrics.com https://stats.g.doubleclick.net https://ad.doubleclick.net" + FORMS_CONNECT_SRC,
+              "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.google.com https://www.googleadservices.com https://api.desertrecoverycenters.com https://challenges.cloudflare.com https://api.livechatinc.com https://cdn.livechatinc.com wss://*.livechatinc.com https://*.tctm.co https://*.calltrackingmetrics.com https://stats.g.doubleclick.net https://ad.doubleclick.net https://ingest.promptwatch.com" + FORMS_CONNECT_SRC,
               "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://challenges.cloudflare.com https://secure.livechatinc.com https://maps.google.com https://www.google.com",
               "object-src 'none'",
               "base-uri 'self'",

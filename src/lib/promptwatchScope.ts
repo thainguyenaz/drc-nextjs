@@ -1,0 +1,94 @@
+// Promptwatch (AI referral analytics) scope rules.
+//
+// Counsel (Justin) conditionally approved Promptwatch on 2026-12-08 for
+// PUBLIC EDUCATIONAL AND BLOG PAGES ONLY. It must never load or report on
+// admissions, insurance, verification, forms, assessments, scheduling or
+// patient pages. That is enforced here as an ALLOWLIST: a path is out of
+// scope unless it matches an entry below, so any page added later is
+// excluded by default. Adding a path to this list needs counsel sign-off.
+//
+// What the vendor client sends (read from ingest.promptwatch.com/js/
+// client.min.js v0.1.0 on 2026-12-08): project_id, action, version, and a
+// payload of { href (full URL incl. query string and hash), referrer,
+// locale, timezone }, via fetch POST with credentials:"omit". It sets no
+// cookies or storage. With auto pageview ON it monkeypatches
+// history.pushState and listens to popstate/hashchange, which would report
+// EVERY client-side navigation for the rest of the session, including onto
+// excluded pages. So PromptwatchScript loads it with auto pageview OFF and
+// fires each hit manually, only after shouldReportPromptwatchHit() passes.
+
+export const PROMPTWATCH_PROJECT_ID = "e555f7ac-3de2-4bc5-9250-f85010745e94";
+export const PROMPTWATCH_SCRIPT_SRC =
+  "https://ingest.promptwatch.com/js/client.min.js";
+
+// Exact paths, or a prefix ending in "/*" for a section and everything
+// under it. Keep this list short and educational only.
+export const PROMPTWATCH_ALLOWED_PATHS = [
+  "/blog/*",
+  "/resources/blog/*",
+  "/resources/intervention-guide",
+  "/resources/detox-guide",
+  "/resources/addiction-detox-guide",
+];
+
+// Query parameters allowed to leave in the href. AI apps tag outbound links
+// with utm_source (e.g. utm_source=chatgpt.com), which is the signal we want.
+// Anything else (gclid, form prefill, search terms) means we skip the hit
+// entirely, because the vendor client always sends the full href.
+export const PROMPTWATCH_ALLOWED_QUERY_KEYS = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+];
+
+function normalizePath(pathname: string): string {
+  if (pathname.length > 1 && pathname.endsWith("/")) {
+    return pathname.slice(0, -1);
+  }
+  return pathname;
+}
+
+export function isPromptwatchAllowedPath(
+  pathname: string | null | undefined,
+): boolean {
+  if (!pathname) return false;
+  const path = normalizePath(pathname);
+  return PROMPTWATCH_ALLOWED_PATHS.some((entry) => {
+    if (entry.endsWith("/*")) {
+      const base = entry.slice(0, -2);
+      return path === base || path.startsWith(`${base}/`);
+    }
+    return path === entry;
+  });
+}
+
+export function hasOnlyAllowedQuery(search: string, hash: string): boolean {
+  if (hash && hash !== "#") return false;
+  const params = new URLSearchParams(search);
+  return Array.from(params.keys()).every((key) =>
+    PROMPTWATCH_ALLOWED_QUERY_KEYS.includes(key),
+  );
+}
+
+export function shouldReportPromptwatchHit(loc: {
+  pathname: string;
+  search: string;
+  hash: string;
+}): boolean {
+  return (
+    isPromptwatchAllowedPath(loc.pathname) &&
+    hasOnlyAllowedQuery(loc.search, loc.hash)
+  );
+}
+
+// Go-live switch. Preview deploys always load it (for the network test).
+// Production loads it only when PROMPTWATCH_ENABLED=true is set in Vercel,
+// which should happen only after counsel's final approval.
+export function isPromptwatchEnabled(
+  vercelEnv: string | undefined,
+  flag: string | undefined,
+): boolean {
+  if (vercelEnv === "preview") return true;
+  if (vercelEnv === "production") return flag === "true";
+  return false;
+}
