@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   isPromptwatchAllowedPath,
   isPromptwatchEnabled,
+  isSafePromptwatchReferrer,
   shouldReportPromptwatchHit,
 } from "./promptwatchScope";
 
@@ -66,6 +67,23 @@ describe("shouldReportPromptwatchHit", () => {
       shouldReportPromptwatchHit(loc("/blog/a", "?utm_source=x&email=a@b.c")),
     ).toBe(false);
     expect(shouldReportPromptwatchHit(loc("/blog/a", "", "#form"))).toBe(false);
+  });
+});
+
+describe("isSafePromptwatchReferrer", () => {
+  const origin = "https://desertrecoverycenters.com";
+  it("accepts empty and external referrers", () => {
+    expect(isSafePromptwatchReferrer("", origin)).toBe(true);
+    expect(isSafePromptwatchReferrer("https://chatgpt.com/", origin)).toBe(true);
+  });
+  it("accepts same-origin referrers that are themselves in scope", () => {
+    expect(isSafePromptwatchReferrer(`${origin}/blog/a`, origin)).toBe(true);
+  });
+  it("rejects same-origin referrers from excluded pages or with params", () => {
+    expect(isSafePromptwatchReferrer(`${origin}/insurance`, origin)).toBe(false);
+    expect(isSafePromptwatchReferrer(`${origin}/get-help?x=1`, origin)).toBe(false);
+    expect(isSafePromptwatchReferrer(`${origin}/blog/a?gclid=1`, origin)).toBe(false);
+    expect(isSafePromptwatchReferrer("not a url", origin)).toBe(false);
   });
 });
 

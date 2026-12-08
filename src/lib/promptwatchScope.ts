@@ -81,6 +81,33 @@ export function shouldReportPromptwatchHit(loc: {
   );
 }
 
+// The vendor client sends document.referrer as `referrer` on the FIRST hit
+// of a page load (later hits use the previously reported href, which has
+// already passed these rules). Same-origin referrers carry the full DRC URL
+// (Referrer-Policy strict-origin-when-cross-origin), so a hard navigation
+// from /insurance to a blog post would leak "/insurance". Rule: an empty or
+// cross-origin referrer is fine (that is the AI-referral signal: cross-origin
+// referrers arrive as bare origins); a same-origin referrer must itself pass
+// shouldReportPromptwatchHit, otherwise no hit is sent for that page load.
+export function isSafePromptwatchReferrer(
+  referrer: string,
+  siteOrigin: string,
+): boolean {
+  if (!referrer) return true;
+  let ref: URL;
+  try {
+    ref = new URL(referrer);
+  } catch {
+    return false;
+  }
+  if (ref.origin !== siteOrigin) return true;
+  return shouldReportPromptwatchHit({
+    pathname: ref.pathname,
+    search: ref.search,
+    hash: ref.hash,
+  });
+}
+
 // Go-live switch. Preview deploys always load it (for the network test).
 // Production loads it only when PROMPTWATCH_ENABLED=true is set in Vercel,
 // which should happen only after counsel's final approval.

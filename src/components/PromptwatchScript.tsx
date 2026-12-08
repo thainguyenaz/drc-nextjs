@@ -7,6 +7,7 @@ import {
   PROMPTWATCH_PROJECT_ID,
   PROMPTWATCH_SCRIPT_SRC,
   isPromptwatchAllowedPath,
+  isSafePromptwatchReferrer,
   shouldReportPromptwatchHit,
 } from "@/lib/promptwatchScope";
 
@@ -39,6 +40,13 @@ export default function PromptwatchScript({ enabled }: { enabled: boolean }) {
     const { pathname: p, search, hash, href } = window.location;
     if (!shouldReportPromptwatchHit({ pathname: p, search, hash })) return;
     if (lastReported.current === href) return;
+    // First hit of this page load carries document.referrer verbatim.
+    if (
+      lastReported.current === null &&
+      !isSafePromptwatchReferrer(document.referrer, window.location.origin)
+    ) {
+      return;
+    }
     const client = window.pwc;
     if (!client || typeof client.pageView !== "function") return;
     lastReported.current = href;
