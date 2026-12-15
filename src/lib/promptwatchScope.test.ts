@@ -17,44 +17,47 @@ const loc = (pathname: string, search = "", hash = "") => ({
   hash,
 });
 
-describe("isPromptwatchAllowedPath", () => {
-  it("allows blog posts and guides", () => {
-    expect(isPromptwatchAllowedPath("/blog/signs-of-addiction")).toBe(true);
-    expect(isPromptwatchAllowedPath("/resources/blog")).toBe(true);
-    expect(isPromptwatchAllowedPath("/resources/blog/some-post/")).toBe(true);
-    expect(isPromptwatchAllowedPath("/resources/intervention-guide")).toBe(true);
-  });
-
-  it("blocks admissions, insurance, forms, assessments and service pages", () => {
+describe("isPromptwatchAllowedPath (sitewide since 2026-12-15)", () => {
+  it("allows admissions, insurance, treatment, location and blog pages", () => {
     for (const p of [
       "/",
       "/insurance",
       "/insurance/aetna",
       "/get-help",
       "/contact",
-      "/admissions",
-      "/verify-insurance",
-      "/resources/mental-health-assessment",
-      "/assessment-unavailable",
-      "/resources/cost-of-rehab",
-      "/resources/what-to-bring",
-      "/resources/faq",
-      "/resources",
+      "/levels-of-care/residential-treatment",
+      "/locations/glendale/anxiety-treatment",
       "/mental-health/depression-treatment",
-      "/addiction/alcoholism-treatment",
-      "/levels-of-care",
-      "/locations",
-      "/blogx",
-      "/resources/blogroll",
-      "/resources/intervention-guide/extra",
+      "/blog/signs-of-addiction",
+      "/resources/blog/some-post/",
+      "/resources/cost-of-rehab",
+    ]) {
+      expect(isPromptwatchAllowedPath(p), p).toBe(true);
+    }
+  });
+
+  it("keeps assessment, preview and API routes excluded", () => {
+    for (const p of [
+      "/assessment-unavailable",
+      "/assessment-unavailable/",
+      "/assessment-unavailable/x",
+      "/resources/mental-health-assessment",
+      "/resources/mental-health-assessment/results",
+      "/template-preview",
+      "/api/forms",
     ]) {
       expect(isPromptwatchAllowedPath(p), p).toBe(false);
     }
   });
 
-  it("treats empty input as blocked", () => {
+  it("does not exclude look-alike paths", () => {
+    expect(isPromptwatchAllowedPath("/assessment-unavailable-info")).toBe(true);
+  });
+
+  it("treats empty or relative input as blocked", () => {
     expect(isPromptwatchAllowedPath(null)).toBe(false);
     expect(isPromptwatchAllowedPath("")).toBe(false);
+    expect(isPromptwatchAllowedPath("insurance")).toBe(false);
   });
 });
 
@@ -85,7 +88,9 @@ describe("isSafePromptwatchReferrer", () => {
     expect(isSafePromptwatchReferrer(`${origin}/blog/a`, origin)).toBe(true);
   });
   it("rejects same-origin referrers from excluded pages or with params", () => {
-    expect(isSafePromptwatchReferrer(`${origin}/insurance`, origin)).toBe(false);
+    expect(
+      isSafePromptwatchReferrer(`${origin}/resources/mental-health-assessment`, origin),
+    ).toBe(false);
     expect(isSafePromptwatchReferrer(`${origin}/get-help?x=1`, origin)).toBe(false);
     expect(isSafePromptwatchReferrer(`${origin}/blog/a?gclid=1`, origin)).toBe(false);
     expect(isSafePromptwatchReferrer("not a url", origin)).toBe(false);

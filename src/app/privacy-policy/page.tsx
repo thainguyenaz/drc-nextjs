@@ -57,7 +57,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <h3>AI Search Referral Analytics</h3>
             <p>
-              On certain public educational and blog pages only, we use Promptwatch, an analytics service, to understand when visitors reach those pages from AI assistants such as ChatGPT. On those pages, your browser sends Promptwatch the address of the page you are viewing, the address of the page that referred you, your browser language, and your time zone. Like any website you visit, Promptwatch also receives your IP address and browser type when your browser contacts it. Promptwatch does not place cookies on our website, and we do not share form submissions or any information you provide to us with Promptwatch. We do not use Promptwatch on pages related to admissions, insurance or benefits verification, contact or intake forms, assessments, or scheduling.
+              We use Promptwatch, an analytics service, to understand when visitors reach our website from AI assistants such as ChatGPT and which pages they view. When you view a page on our website, your browser sends Promptwatch the address of that page, the address of the page that referred you, your browser language, and your time zone. Like any website you visit, Promptwatch also receives your IP address and browser type when your browser contacts it. Promptwatch does not place cookies on our website, and we do not share form submissions or any information you type into our forms with Promptwatch. We do not use Promptwatch on our online assessment pages.
             </p>
 
             <h2>SMS Communications and TCPA Disclosure</h2>

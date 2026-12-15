@@ -11,11 +11,11 @@ import {
   shouldReportPromptwatchHit,
 } from "@/lib/promptwatchScope";
 
-// Promptwatch AI referral analytics, scoped to the educational/blog
-// allowlist in src/lib/promptwatchScope.ts (read the rationale there).
+// Promptwatch AI referral analytics, scoped by the exclusion list in
+// src/lib/promptwatchScope.ts (read the rationale there).
 //
 // Two rules make the scope hold under client-side navigation:
-// 1. The vendor script is only ever injected while on an allowed page.
+// 1. The vendor script is only ever injected while on an in-scope page.
 // 2. It is loaded with auto pageview OFF, so it installs no pushState /
 //    popstate / hashchange hooks. Every hit is sent from here, and only
 //    after shouldReportPromptwatchHit() passes for the current URL. Once

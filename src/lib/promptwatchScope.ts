@@ -1,11 +1,10 @@
 // Promptwatch (AI referral analytics) scope rules.
 //
-// Counsel (Justin) conditionally approved Promptwatch on 2026-12-08 for
-// PUBLIC EDUCATIONAL AND BLOG PAGES ONLY. It must never load or report on
-// admissions, insurance, verification, forms, assessments, scheduling or
-// patient pages. That is enforced here as an ALLOWLIST: a path is out of
-// scope unless it matches an entry below, so any page added later is
-// excluded by default. Adding a path to this list needs counsel sign-off.
+// History: counsel (Justin) conditionally approved Promptwatch on 2026-12-08
+// for public educational and blog pages only (allowlist). On 2026-12-15 the
+// owner expanded it to sitewide, keeping the exclusions in
+// PROMPTWATCH_EXCLUDED_PATHS below. Removing an exclusion needs counsel
+// sign-off.
 //
 // What the vendor client sends (read from ingest.promptwatch.com/js/
 // client.min.js v0.1.0 on 2026-12-08): project_id, action, version, and a
@@ -28,14 +27,23 @@ export const PROMPTWATCH_SCRIPT_SRC = "/vendor/promptwatch/client-0.1.0.min.js";
 export const PROMPTWATCH_SCRIPT_SHA256 =
   "2caf814d9fb7eab31007cb31312b2df96dc0b4792fdb963531e89488c7510633";
 
-// Exact paths, or a prefix ending in "/*" for a section and everything
-// under it. Keep this list short and educational only.
-export const PROMPTWATCH_ALLOWED_PATHS = [
-  "/blog/*",
-  "/resources/blog/*",
-  "/resources/intervention-guide",
-  "/resources/detox-guide",
-  "/resources/addiction-detox-guide",
+// SCOPE CHANGE 2026-12-15 (owner decision, Thai; BAA reviewed by counsel):
+// expanded from educational/blog pages to SITEWIDE, including admissions and
+// insurance pages, at the vendor's request. Previous scope was an allowlist
+// of /blog/*, /resources/blog/* and three guides.
+//
+// Still excluded, PERMANENTLY unless counsel says otherwise:
+// - Assessment pages: a pageview alone reveals health-condition intent
+//   (counsel directive 2026-08-26 for /assessment-unavailable; same logic
+//   for the on-site assessment).
+// - Internal preview routes and API routes.
+// Each entry is an exact path, or a prefix ending in "/*" for a section and
+// everything under it.
+export const PROMPTWATCH_EXCLUDED_PATHS = [
+  "/assessment-unavailable/*",
+  "/resources/mental-health-assessment/*",
+  "/template-preview/*",
+  "/api/*",
 ];
 
 // Query parameters allowed to leave in the href. AI apps tag outbound links
@@ -55,18 +63,20 @@ function normalizePath(pathname: string): string {
   return pathname;
 }
 
+function matchesEntry(path: string, entry: string): boolean {
+  if (entry.endsWith("/*")) {
+    const base = entry.slice(0, -2);
+    return path === base || path.startsWith(`${base}/`);
+  }
+  return path === entry;
+}
+
 export function isPromptwatchAllowedPath(
   pathname: string | null | undefined,
 ): boolean {
-  if (!pathname) return false;
+  if (!pathname || !pathname.startsWith("/")) return false;
   const path = normalizePath(pathname);
-  return PROMPTWATCH_ALLOWED_PATHS.some((entry) => {
-    if (entry.endsWith("/*")) {
-      const base = entry.slice(0, -2);
-      return path === base || path.startsWith(`${base}/`);
-    }
-    return path === entry;
-  });
+  return !PROMPTWATCH_EXCLUDED_PATHS.some((entry) => matchesEntry(path, entry));
 }
 
 export function hasOnlyAllowedQuery(search: string, hash: string): boolean {
