@@ -27,6 +27,8 @@ export default function PrivacyPolicyPage() {
           <div className="max-w-3xl mx-auto prose prose-sage">
             <p className="text-lg text-stone-600 leading-relaxed">
               <strong>Effective Date:</strong> January 1, 2025
+              <br />
+              <strong>Last Updated:</strong> December 15, 2026
             </p>
 
             <h2>Information We Collect</h2>
@@ -52,6 +54,10 @@ export default function PrivacyPolicyPage() {
             <h2>Cookies and Tracking</h2>
             <p>
               Our website uses cookies and similar technologies to improve functionality and analyze usage patterns. You can control cookie preferences through your browser settings.
+            </p>
+            <h3>AI Search Referral Analytics</h3>
+            <p>
+              On certain public educational and blog pages only, we use Promptwatch, an analytics service, to understand when visitors reach those pages from AI assistants such as ChatGPT. On those pages, your browser sends Promptwatch the address of the page you are viewing, the address of the page that referred you, your browser language, and your time zone. Like any website you visit, Promptwatch also receives your IP address and browser type when your browser contacts it. Promptwatch does not place cookies on our website, and we do not share form submissions or any information you provide to us with Promptwatch. We do not use Promptwatch on pages related to admissions, insurance or benefits verification, contact or intake forms, assessments, or scheduling.
             </p>
 
             <h2>SMS Communications and TCPA Disclosure</h2>
