@@ -72,7 +72,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-white">
         <TrackingScripts />
-        {/* Promptwatch: allowlisted educational/blog pages only, preview
+        {/* Promptwatch: sitewide except assessment pages, preview
             always, production only with PROMPTWATCH_ENABLED=true. See
             src/lib/promptwatchScope.ts. */}
         <PromptwatchScript
