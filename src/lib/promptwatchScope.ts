@@ -18,8 +18,15 @@
 // fires each hit manually, only after shouldReportPromptwatchHit() passes.
 
 export const PROMPTWATCH_PROJECT_ID = "e555f7ac-3de2-4bc5-9250-f85010745e94";
-export const PROMPTWATCH_SCRIPT_SRC =
-  "https://ingest.promptwatch.com/js/client.min.js";
+// Self-hosted, pinned copy of the vendor client (vendor confirmed
+// self-hosting is supported, 2026-12-14). Byte-identical to
+// ingest.promptwatch.com/js/client.min.js v0.1.0 as fetched 2026-12-14;
+// promptwatchScope.test.ts fails if the file changes. Updating it means a
+// new reviewed file name and a new hash, never an in-place edit. Events
+// still POST to ingest.promptwatch.com (CSP connect-src only).
+export const PROMPTWATCH_SCRIPT_SRC = "/vendor/promptwatch/client-0.1.0.min.js";
+export const PROMPTWATCH_SCRIPT_SHA256 =
+  "2caf814d9fb7eab31007cb31312b2df96dc0b4792fdb963531e89488c7510633";
 
 // Exact paths, or a prefix ending in "/*" for a section and everything
 // under it. Keep this list short and educational only.

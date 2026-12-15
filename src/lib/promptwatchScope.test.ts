@@ -1,5 +1,10 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  PROMPTWATCH_SCRIPT_SHA256,
+  PROMPTWATCH_SCRIPT_SRC,
   isPromptwatchAllowedPath,
   isPromptwatchEnabled,
   isSafePromptwatchReferrer,
@@ -94,5 +99,14 @@ describe("isPromptwatchEnabled", () => {
     expect(isPromptwatchEnabled("production", "true")).toBe(true);
     expect(isPromptwatchEnabled("development", "true")).toBe(false);
     expect(isPromptwatchEnabled(undefined, "true")).toBe(false);
+  });
+});
+
+describe("pinned vendor script", () => {
+  it("matches the reviewed SHA-256 byte for byte", () => {
+    const file = readFileSync(join(process.cwd(), "public", PROMPTWATCH_SCRIPT_SRC));
+    expect(createHash("sha256").update(file).digest("hex")).toBe(
+      PROMPTWATCH_SCRIPT_SHA256,
+    );
   });
 });
