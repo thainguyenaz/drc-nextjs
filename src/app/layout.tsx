@@ -5,6 +5,8 @@ import SchemaScript from "@/components/SchemaScript";
 import { getMedicalOrganizationSchema } from "@/lib/schema";
 import LiveChatLoader from "@/components/LiveChatLoader";
 import TrackingScripts from "@/components/TrackingScripts";
+import PromptwatchScript from "@/components/PromptwatchScript";
+import { isPromptwatchEnabled } from "@/lib/promptwatchScope";
 import WebVitals from "@/components/WebVitals";
 
 const inter = Inter({
@@ -70,6 +72,15 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-white">
         <TrackingScripts />
+        {/* Promptwatch: allowlisted educational/blog pages only, preview
+            always, production only with PROMPTWATCH_ENABLED=true. See
+            src/lib/promptwatchScope.ts. */}
+        <PromptwatchScript
+          enabled={isPromptwatchEnabled(
+            process.env.VERCEL_ENV,
+            process.env.PROMPTWATCH_ENABLED,
+          )}
+        />
         <main>{children}</main>
         <LiveChatLoader />
         <WebVitals />
