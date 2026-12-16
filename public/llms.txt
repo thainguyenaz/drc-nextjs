@@ -26,9 +26,7 @@ Desert Recovery Centers is a Joint Commission accredited luxury behavioral healt
 - Dr. Reyes Topete, MD, FASAM, Attending Physician
 - Jason Inserra, Director of Operations
 - Adam Leonard, Admissions Director
-- Dr. Caitlin Ellis, Licensed Clinical Psychologist
 - Dr. Jonathan Shelton, Licensed Clinical Psychologist
-- Dr. Madison Day-Robinson, Licensed Clinical Psychologist
 
 ## Services
 Addiction Treatment: alcohol, heroin, fentanyl, cocaine, meth, marijuana, prescription drugs, stimulants, gambling, sex addiction
@@ -37,7 +35,7 @@ Therapies: CBT, DBT, EMDR, trauma therapy, 12-step, SoftWave therapy, holistic t
 Levels of Care: residential treatment (10-bed max per facility), PHP, IOP, outpatient, NeuroStar TMS (provided by affiliated Desert TMS LLC)
 
 ## Key Pages
-- [Homepage](https://desertrecoverycenters.com/): Luxury addiction and mental health treatment in Arizona
+- [Homepage](https://desertrecoverycenters.com): Luxury addiction and mental health treatment in Arizona
 - [Addiction Treatment](https://desertrecoverycenters.com/addiction-treatment): Evidence-based treatment for alcohol, opioid, stimulant, and behavioral addictions
 - [Mental Health Treatment](https://desertrecoverycenters.com/mental-health): Residential and outpatient care for anxiety, depression, PTSD, bipolar, OCD, and more
 - [Locations](https://desertrecoverycenters.com/locations): Glendale, Scottsdale, and Phoenix facility pages
