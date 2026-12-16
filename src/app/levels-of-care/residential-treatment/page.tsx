@@ -86,7 +86,7 @@ export default function ResidentialTreatmentPage() {
         url="/levels-of-care/residential-treatment"
         name="Residential Addiction Treatment in Arizona | Desert Recovery Centers"
         dateModified="2026-04-07"
-        reviewer="carr"
+        reviewer="nguyen"
         about={{
           "@type": "MedicalTherapy",
           name: "Residential Addiction Treatment",
