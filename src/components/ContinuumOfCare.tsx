@@ -6,8 +6,8 @@ import Link from "next/link";
 const phases = [
   {
     step: "01",
-    title: "Coordinated Medical Detox",
-    desc: "Medically supervised withdrawal coordinated through trusted partner facilities with 24/7 nursing and physician oversight, before you transition into residential care at DRC.",
+    title: "Medical Detox (Before Admission)",
+    desc: "Medically supervised withdrawal at an independent detox facility with 24/7 nursing and physician oversight. DRC does not provide detox; residential care at DRC follows.",
     href: "/levels-of-care/detox",
   },
   {

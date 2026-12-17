@@ -152,7 +152,7 @@ export default function BlueCrossInsurancePage() {
               {[
                 {
                   title: "Medical Detoxification",
-                  desc: "Medically supervised withdrawal management, coordinated by DRC through a trusted partner facility. BCBS typically covers detox as a medically necessary acute service.",
+                  desc: "Medically supervised withdrawal management at an independent detox facility; DRC does not provide detox. BCBS typically covers detox as a medically necessary acute service.",
                 },
                 {
                   title: "Residential Treatment",
@@ -241,7 +241,7 @@ export default function BlueCrossInsurancePage() {
             <div className="grid md:grid-cols-2 gap-4">
               {[
                 "Insurance specialists experienced with BCBS affiliates nationwide and BCBS of Arizona",
-                "DRC residential treatment through IOP and aftercare, with detox coordinated at trusted partner facilities",
+                "DRC residential treatment through IOP and aftercare, after detox at an independent facility",
                 "Evidence-based treatment including CBT, DBT, EMDR, and holistic therapies",
                 "Dual diagnosis programs for co-occurring mental health and substance use disorders",
                 "Luxury residential facilities in Scottsdale and Glendale, plus an outpatient center in Phoenix",

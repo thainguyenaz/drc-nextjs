@@ -13,7 +13,7 @@ const PAGE_URL =
 export const metadata: Metadata = {
   title: "Addiction Treatment in Arizona | Desert Recovery Centers",
   description:
-    "Residential drug and alcohol treatment in Glendale and Scottsdale, Arizona. Doctoral-level clinical team, 24/7 admissions, detox coordinated through trusted partners, most commercial PPO insurance accepted. Joint Commission accredited. Call (623) 305-0496.",
+    "Residential drug and alcohol treatment in Glendale and Scottsdale, Arizona. Doctoral-level clinical team, 24/7 admissions, most commercial PPO insurance accepted on an out-of-network basis. Joint Commission accredited. Call (623) 305-0496.",
   alternates: { canonical: PAGE_URL },
   robots: { index: false, follow: false },
 };
@@ -45,7 +45,7 @@ const steps = [
   },
   {
     title: "We build your plan",
-    body: "Our clinical team designs care around your needs, including arranging detox if you need it first.",
+    body: "Our clinical team designs care around your needs and the level of care that fits.",
   },
   {
     title: "You begin care",
@@ -62,7 +62,7 @@ const faqs = [
   {
     question: "Do you provide detox?",
     answer:
-      "Detox is not provided at our facilities. Our team coordinates medical detox through trusted partner providers, then welcomes you into our residential program once you are medically stable. We manage the hand-off so you are supported through every step.",
+      "Detox is not provided at our facilities. Medical detox happens first at an independent detox facility; once you are medically stable, our residential program can begin.",
   },
   {
     question: "What happens when I call?",
@@ -293,21 +293,22 @@ export default function AddictionLandingPage() {
           </div>
         </section>
 
-        {/* Section 4 - Need Detox First? We Help Arrange It.
-            DETOX RULE: detox is NOT provided on-site; it is coordinated
-            through trusted partner providers only. Do not claim on-site detox. */}
+        {/* Section 4 - Need Detox First?
+            DETOX RULE (Oct 2026): DRC does NOT provide, coordinate, arrange,
+            or partner for detox. Detox happens at an independent facility.
+            Say nothing about referral arrangements. */}
         <section className="bg-white border-y border-gray-100">
           <div className="max-w-3xl mx-auto px-6 py-14">
             <h2 className="font-display text-3xl sm:text-4xl text-forest font-semibold mb-6">
-              Need Detox First? We Help Arrange It
+              Need Detox First?
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               Many people need to safely detox before residential treatment
-              begins. While detox is not provided at our facilities, our team
-              coordinates medical detox through trusted partner providers, then
-              welcomes you into our residential program once you are medically
-              stable. We manage the hand-off so you are supported through every
-              step, from your first call to the day you arrive with us.
+              begins. Detox is not provided at our facilities; it happens at an
+              independent medical detox facility. Once you are medically
+              stable, our residential program can begin, and our admissions
+              team can answer questions about benefits and next steps from
+              your first call.
             </p>
           </div>
         </section>

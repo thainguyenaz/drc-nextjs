@@ -60,7 +60,7 @@ export default function HeroinAddictionPage() {
               You&apos;re tired. Tired of the hustle, finding it, using it, coming down, and doing it all over again just to feel okay. Tired of the lies, the track marks you try to cover, the look on your family&apos;s face when they figure it out. Heroin has narrowed your entire world down to one thing, and everything else has fallen away. You didn&apos;t plan for this. Nobody does.
             </p>
             <p className="text-gray-600 leading-relaxed text-lg mt-4">
-              At Desert Recovery Centers, we&apos;ve worked with hundreds of people in exactly your situation. Our heroin addiction treatment program coordinates medically supervised detox through partner facilities, then continues with long-term behavioral therapy and MAT at our residential locations to give you the strongest possible foundation for recovery.
+              At Desert Recovery Centers, we&apos;ve worked with hundreds of people in exactly your situation. After medically supervised detox at an independent facility, our heroin addiction treatment program provides long-term behavioral therapy and MAT at our residential locations to give you the strongest possible foundation for recovery.
             </p>
 
             <h2 className="font-display text-2xl text-forest font-semibold mt-10 mb-4">
@@ -107,7 +107,7 @@ export default function HeroinAddictionPage() {
               {[
                 {
                   title: "Medically Supervised Detox",
-                  desc: "We coordinate medically supervised detox at a trusted partner facility, where the medical team manages withdrawal with comfort medications and 24/7 monitoring, keeping you safe during the most physically demanding phase. You then transition to Desert Recovery Centers for residential treatment.",
+                  desc: "Heroin detox happens at an independent medical detox facility, where the medical team manages withdrawal with comfort medications and 24/7 monitoring. DRC does not provide detox; residential treatment at Desert Recovery Centers follows.",
                 },
                 {
                   title: "Medication-Assisted Treatment (MAT)",
@@ -165,12 +165,12 @@ export default function HeroinAddictionPage() {
           {
             question: "What is heroin addiction treatment at Desert Recovery Centers?",
             answer:
-              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona coordinating medically supervised detox through partner facilities and providing MAT programs for heroin and opioid dependence at our residential locations. With only 10 beds per facility, clients receive intensive, personalized care from doctoral-level clinicians.",
+              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona providing MAT programs for heroin and opioid dependence at our residential locations, after detox at an independent medical facility. With only 10 beds per facility, clients receive intensive, personalized care from doctoral-level clinicians.",
           },
           {
             question: "How does Desert Recovery Centers treat heroin addiction?",
             answer:
-              "Treatment includes medically supervised detox via partner facility, MAT with Suboxone and Vivitrol, individual and group therapy (CBT, motivational interviewing), EMDR for trauma, holistic therapies, and dual diagnosis care for co-occurring mental health conditions.",
+              "Treatment at DRC begins after medical detox at an independent facility and includes MAT with Suboxone and Vivitrol, individual and group therapy (CBT, motivational interviewing), EMDR for trauma, holistic therapies, and dual diagnosis care for co-occurring mental health conditions.",
           },
           {
             question: "Does Desert Recovery Centers accept insurance for heroin rehab?",

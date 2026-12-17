@@ -136,7 +136,7 @@ export default function CignaInsurancePage() {
               {[
                 {
                   title: "Medical Detoxification",
-                  desc: "Medically supervised detox, coordinated by DRC through a trusted partner facility. Cigna typically covers detox as a medically necessary first step in addiction treatment.",
+                  desc: "Medically supervised detox at an independent detox facility; DRC does not provide detox. Cigna typically covers detox as a medically necessary first step in addiction treatment.",
                 },
                 {
                   title: "Residential Treatment",

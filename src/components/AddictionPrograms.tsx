@@ -134,7 +134,7 @@ export default function AddictionPrograms() {
             Addiction Treatment Programs
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            From detox coordination through long-term recovery support, our
+            From residential care through long-term recovery support, our
             addiction programs are built on science, guided by compassion.
           </p>
         </div>

@@ -136,7 +136,7 @@ export default function AetnaInsurancePage() {
               {[
                 {
                   title: "Medical Detoxification",
-                  desc: "Medically managed withdrawal, which DRC coordinates through a trusted partner facility. Aetna recognizes detox as an essential first step and typically covers it when clinical criteria are met.",
+                  desc: "Medically managed withdrawal at an independent detox facility; DRC does not provide detox. Aetna recognizes detox as an essential first step and typically covers it when clinical criteria are met.",
                 },
                 {
                   title: "Residential Treatment",

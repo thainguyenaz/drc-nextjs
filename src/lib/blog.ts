@@ -972,7 +972,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>If you've tried to stop drinking and felt a terrifying spike in anxiety, racing heart, sweating, or something that felt like a panic attack, that is your nervous system in rebound. When alcohol is removed, the brain doesn't return to baseline quietly. It overshoots into a hyperactive state, producing symptoms that are nearly identical to severe anxiety or panic disorder.</p>
 
-<p>This withdrawal-related anxiety is biological. It is not evidence that you need alcohol to function. For most people, it improves substantially within the first few weeks of abstinence, once the nervous system stabilizes. But getting through that window safely often requires medical support. Withdrawal from alcohol can be medically serious, and a supervised detox through a partner facility is the safest way to manage it before continuing into longer-term care.</p>
+<p>This withdrawal-related anxiety is biological. It is not evidence that you need alcohol to function. For most people, it improves substantially within the first few weeks of abstinence, once the nervous system stabilizes. But getting through that window safely often requires medical support. Withdrawal from alcohol can be medically serious, and supervised medical detox is the safest way to manage it before continuing into longer-term care.</p>
 
 <h2>Which Anxiety Disorders Are Most Commonly Involved</h2>
 
@@ -1019,7 +1019,7 @@ export const blogPosts: BlogPost[] = [
 <li>You're having thoughts of harming yourself (if this is you right now, call 988 or go to your nearest emergency room)</li>
 </ul>
 
-<p>A dual diagnosis program, one that treats the anxiety disorder and the Alcohol Use Disorder together rather than in sequence, gives you the best shot at lasting improvement. At Desert Recovery Centers, the clinical team evaluates both conditions from the start and builds treatment around what's actually driving the pattern, not just the drinking on the surface. For anyone who needs medical detox first, Desert Recovery Centers coordinates that through partner facilities and continues care from there.</p>
+<p>A dual diagnosis program, one that treats the anxiety disorder and the Alcohol Use Disorder together rather than in sequence, gives you the best shot at lasting improvement. At Desert Recovery Centers, the clinical team evaluates both conditions from the start and builds treatment around what's actually driving the pattern, not just the drinking on the surface. For anyone who needs medical detox first, that happens at an independent medical facility before treatment at Desert Recovery Centers begins.</p>
 
 <p>You don't have to figure out which problem came first before you can ask for help. You just have to make the call.</p>
 
@@ -1091,7 +1091,7 @@ export const blogPosts: BlogPost[] = [
   <li>Medication evaluation when depression has an independent course</li>
   <li>Group work that normalizes co-occurring conditions rather than treating them as separate problems</li>
   <li>Family education, because the people around someone in recovery need accurate information too</li>
-  <li>Coordination with a medical partner for withdrawal management when detox is needed before treatment begins</li>
+  <li>A clear answer on where detox happens when it is needed before treatment begins</li>
 </ul>
 
 <p>When both conditions receive simultaneous, evidence-based attention, outcomes are meaningfully better than sequential or one-sided treatment.</p>
@@ -1200,7 +1200,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>For any psychiatric emergency or thoughts of self-harm, call 911 or 988, or go to the nearest emergency room. These are not problems to manage at home.</p>
 
-<p>Beyond emergencies, professional treatment makes sense when you have been using benzodiazepines daily for more than a few weeks, when your dose is high, when you have tried to cut back before and could not, or when withdrawal symptoms have already started and are getting worse rather than better. Medically supervised withdrawal management, coordinated through partner facilities, followed by structured treatment, gives your nervous system the support it cannot safely get through willpower alone.</p>
+<p>Beyond emergencies, professional treatment makes sense when you have been using benzodiazepines daily for more than a few weeks, when your dose is high, when you have tried to cut back before and could not, or when withdrawal symptoms have already started and are getting worse rather than better. Medically supervised withdrawal management followed by structured treatment gives your nervous system the support it cannot safely get through willpower alone.</p>
 
 <h2>What Structured Treatment After Detox Provides</h2>
 
@@ -1300,7 +1300,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Note: If you or someone you love is in immediate medical distress or at risk of self-harm, call 911 or 988, or go to the nearest emergency room. Residential treatment is not an emergency service. Get stable first.</p>
 
-<p>At Desert Recovery Centers, the clinical team works with each person to figure out what level of care actually fits. If detox is needed before residential treatment, that happens at a partner facility first, and the transition into residential programming is coordinated from there. From that point, the day-to-day work described above is what treatment looks like: structured, clinical, and built around you getting better.</p>
+<p>At Desert Recovery Centers, the clinical team works with each person to figure out what level of care actually fits. If detox is needed before residential treatment, that happens first at an independent medical detox facility. From that point, the day-to-day work described above is what treatment looks like: structured, clinical, and built around you getting better.</p>
 
 <p>If you have been circling this decision for a while, and you are reading this at an hour when you probably should be sleeping, that is worth paying attention to. You already know something needs to change.</p>
 
@@ -2905,7 +2905,7 @@ ${DISCLAIMER}`
 <p>Integrated treatment addresses both conditions simultaneously, using evidence based therapies like cognitive behavioral therapy, EMDR for trauma, medication management for psychiatric symptoms, and medical support for safe withdrawal and recovery. This is the standard of care at Desert Recovery Centers.</p>
 
 <h2>How Desert Recovery Centers Treats Alcohol Use Disorder</h2>
-<p>At Desert Recovery Centers, <a href="/addiction/alcoholism-treatment">alcohol addiction treatment</a> begins with a comprehensive clinical assessment that evaluates not only the severity of alcohol use but also any co occurring mental health conditions, medical complications, and psychosocial factors. From there, each client receives an individualized treatment plan that may include medically supervised detox, residential treatment, individual and group therapy, holistic wellness programming, and aftercare planning.</p>
+<p>At Desert Recovery Centers, <a href="/addiction/alcoholism-treatment">alcohol addiction treatment</a> begins with a comprehensive clinical assessment that evaluates not only the severity of alcohol use but also any co occurring mental health conditions, medical complications, and psychosocial factors. From there, each client receives an individualized treatment plan that may include residential treatment, individual and group therapy, holistic wellness programming, and aftercare planning.</p>
 <p>Our clinical team, led by licensed psychologists and psychiatric providers, ensures that every client receives the level of care appropriate to their diagnosis. Treatment is not one size fits all, and recovery from alcohol use disorder requires addressing the brain, the body, and the underlying emotional and psychological factors that contribute to the disease.</p>
 <p>If you or someone you love is struggling with alcohol abuse, the most important step is reaching out. Recovery is possible, and it begins with the right clinical support.</p>
 
@@ -3038,7 +3038,7 @@ ${DISCLAIMER}`
 
 <h2>Detox Is the Beginning, Not the End</h2>
 <p>One of the most important things to understand about detox is that it is not treatment. Detox manages the acute physical symptoms of withdrawal, but it does not address the psychological, emotional, and behavioral dimensions of addiction. Research consistently shows that detox alone, without follow up treatment, has very high relapse rates (<a href="https://nida.nih.gov/research-topics/treatment" target="_blank" rel="noopener">NIDA — Treatment</a>).</p>
-<p><a href="/levels-of-care/residential-treatment">Residential treatment</a> following detox provides the therapeutic environment necessary for real recovery work to begin. Because medical detox requires medically supervised care, DRC clients complete detox with one of our trusted medical detox partners before transitioning into residential care at <a href="/locations/glendale">Desert Recovery Centers in Glendale</a>, where programming includes individual therapy, group therapy, holistic wellness, and aftercare planning. This continuum of care is what transforms detox from a temporary pause in substance use into the beginning of lasting recovery.</p>
+<p><a href="/levels-of-care/residential-treatment">Residential treatment</a> following detox provides the therapeutic environment necessary for real recovery work to begin. Because medical detox requires medically supervised care, clients complete detox at an independent medical detox facility before beginning residential care at <a href="/locations/glendale">Desert Recovery Centers in Glendale</a>, where programming includes individual therapy, group therapy, holistic wellness, and aftercare planning. This continuum of care is what transforms detox from a temporary pause in substance use into the beginning of lasting recovery.</p>
 
 ${DISCLAIMER}`
   },
