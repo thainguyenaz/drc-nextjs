@@ -27,7 +27,7 @@ const NETWORK_CLAIMS =
 // was manually reviewed for payer-claim compliance on the date noted.
 // Do NOT add generated posts here as a shortcut — fix the content instead.
 const PAYER_REVIEWED_SLUGS = new Set([
-  "how-insurance-covers-addiction-mental-health-treatment", // reviewed 2026-07-16 (3ace90c, 825f6eb corrections applied)
+  "how-insurance-covers-addiction-mental-health-treatment", // payer scope updated 2026-12-17 per TriWest approval letter 2026-12-02; pending counsel re-review
   "what-is-partial-hospitalization-php-program", // reviewed 2026-07-15 (3ace90c correction applied)
   "neurostar-tms-vs-antidepressants", // reviewed 2026-09-27, counsel-approved OON language (Justin Byan)
   "how-insurance-covers-residential-treatment-in-arizona", // reviewed 2026-08-11 (in-network implication removed, 6923224)
