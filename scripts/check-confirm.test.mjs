@@ -43,6 +43,9 @@ const cases = [
   ["C7 educational mechanics (live Cigna page)", "When you visit an in-network facility, Cigna has pre-negotiated rates with the provider.", 0],
   ["C4 live compliant copy (payers listed before scoped TRICARE claim)", "accepts out-of-network coverage from most major commercial insurance plans (Aetna, Blue Cross Blue Shield, Cigna, and UnitedHealthcare) and offers cash-pay options; TRICARE is in-network for residential treatment, through TriWest.", 0],
   ["C5 scoped TRICARE then distant Aetna", "is in-network with TRICARE for residential treatment through TriWest, and works with Aetna on an out-of-network basis.", 0],
+  // 2026-12-17 all-locations scope (TriWest approval letter 2026-12-02): live wordings must pass
+  ["T all-locations template", "We are also in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations, and offer cash-pay options.", 0],
+  ["T location variant (Glendale/Scottsdale)", "We are also in-network with TRICARE through TriWest for residential treatment at this location, and for PHP and IOP at our Phoenix location, and offer cash-pay options.", 0],
 ];
 
 let failures = 0;

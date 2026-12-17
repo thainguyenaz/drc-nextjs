@@ -26,5 +26,10 @@ or an agent.
    source and a retrieval date. A figure matching on digits is not sourced.
 
 Ground truth for payer posture: TRICARE via TriWest is in-network for
-residential treatment only. Every other payer relationship is
-out-of-network; Medicare, Medicaid, and AHCCCS are not accepted.
+residential treatment, PHP and IOP at all Desert Recovery Centers
+locations (Glendale, Scottsdale, Phoenix). Source: TriWest credentialing
+approval letter dated 2026-12-02 (committee approval 2026-11-17), plus
+owner confirmation of contracted scope; the letter is kept in the
+compliance file, not in this repository. Desert TMS LLC is not covered;
+TMS stays private pay. Every other payer relationship is out-of-network;
+Medicare, Medicaid, and AHCCCS are not accepted.
