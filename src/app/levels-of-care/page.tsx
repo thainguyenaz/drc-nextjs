@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title:
     "Levels of Care: Addiction & Mental Health Treatment in Arizona | Desert Recovery Centers",
   description:
-    "Explore addiction and mental health treatment at Desert Recovery Centers in Arizona: residential, PHP, IOP, outpatient, and aftercare, plus help finding detox.",
+    "Explore addiction and mental health treatment at Desert Recovery Centers in Arizona: residential, PHP, IOP, outpatient, and aftercare, plus what to know about detox.",
   alternates: {
     canonical:
       "https://desertrecoverycenters.com/levels-of-care",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title:
       "Levels of Care: Addiction & Mental Health Treatment in Arizona | Desert Recovery Centers",
     description:
-      "Explore addiction and mental health treatment at Desert Recovery Centers in Arizona: residential, PHP, IOP, outpatient, and aftercare, plus help finding detox.",
+      "Explore addiction and mental health treatment at Desert Recovery Centers in Arizona: residential, PHP, IOP, outpatient, and aftercare, plus what to know about detox.",
     url: "https://desertrecoverycenters.com/levels-of-care",
     images: [
       {
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "Does insurance cover all levels of care?",
-    a: "Most major insurance plans in Arizona cover all medically necessary levels of addiction and mental health treatment, including detox, residential, PHP, IOP, and outpatient services. DRC does not provide detox; our admissions team helps people find medically supervised detox and plans the transition into DRC's residential, PHP, or IOP care. The Mental Health Parity and Addiction Equity Act requires insurers to provide equal coverage for behavioral health and medical conditions. Coverage specifics (including deductibles, copays, and length-of-stay authorizations) vary by plan. Note: Desert Recovery Centers works with commercial carriers on an out-of-network basis; we are in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations, and offer cash-pay options. Our admissions team verifies your insurance benefits across all levels of care and explains your coverage before treatment begins. Call (623) 305-0496 for a free benefits check.",
+    a: "Most major insurance plans in Arizona cover all medically necessary levels of addiction and mental health treatment, including detox, residential, PHP, IOP, and outpatient services. DRC does not provide detox; medically supervised detox happens first at an independent facility, and DRC's residential, PHP, or IOP care follows. The Mental Health Parity and Addiction Equity Act requires insurers to provide equal coverage for behavioral health and medical conditions. Coverage specifics (including deductibles, copays, and length-of-stay authorizations) vary by plan. Note: Desert Recovery Centers works with commercial carriers on an out-of-network basis; we are in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations, and offer cash-pay options. Our admissions team verifies your insurance benefits across all levels of care and explains your coverage before treatment begins. Call (623) 305-0496 for a free benefits check.",
   },
 ];
 
@@ -429,7 +429,7 @@ export default function LevelsOfCarePage() {
             question:
               "Does insurance cover all levels of addiction treatment at DRC?",
             answer:
-              "Most major insurance plans in Arizona cover medically necessary addiction treatment at all levels of care, including detox, residential, PHP, IOP, and outpatient services. DRC does not provide detox; our admissions team helps people find medically supervised detox and plans the transition into DRC's residential, PHP, or IOP care. The Mental Health Parity and Addiction Equity Act requires equal coverage for behavioral health and medical conditions. Note: DRC works with commercial carriers on an out-of-network basis; we are in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations, and offer cash-pay options. DRC's admissions team verifies benefits across all levels before treatment begins. Call (623) 305-0496 for a free insurance check.",
+              "Most major insurance plans in Arizona cover medically necessary addiction treatment at all levels of care, including detox, residential, PHP, IOP, and outpatient services. DRC does not provide detox; medically supervised detox happens first at an independent facility, and DRC's residential, PHP, or IOP care follows. The Mental Health Parity and Addiction Equity Act requires equal coverage for behavioral health and medical conditions. Note: DRC works with commercial carriers on an out-of-network basis; we are in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations, and offer cash-pay options. DRC's admissions team verifies benefits across all levels before treatment begins. Call (623) 305-0496 for a free insurance check.",
           },
         ]}
       />
