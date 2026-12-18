@@ -156,7 +156,7 @@ export default function ResidentialTreatmentPage() {
               <li><strong>Typical stay:</strong> 30 to 90 days, set by clinical progress rather than a fixed calendar.</li>
               <li><strong>Treats</strong> addiction, mental health conditions, and both together (dual diagnosis).</li>
               <li>
-                <strong>Insurance:</strong> out-of-network with most commercial plans, in-network with TRICARE through TriWest, and cash-pay.{" "}
+                <strong>Insurance:</strong> out-of-network with most commercial plans; in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations; cash-pay available.{" "}
                 <Link href="/insurance" className="text-gold font-semibold hover:underline">Verify your benefits</Link>.
               </li>
               <li><strong>Accredited</strong> by The Joint Commission.</li>
