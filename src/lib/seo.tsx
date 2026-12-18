@@ -63,17 +63,21 @@ export function buildMetadata({
   description,
   path,
   ogImage,
+  noindex = false,
 }: {
   title: string;
   description: string;
   path: string;
   ogImage?: string;
+  /** Emit robots noindex,follow. The page stays live and its links still pass. */
+  noindex?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path}`;
   return {
     title,
     description,
     alternates: { canonical: url },
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title,
       description,

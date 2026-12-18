@@ -15,6 +15,19 @@
 import type { SeoPageCopy } from "@/components/seo-template/types";
 import { locationServiceCopy } from "./location-service-copy";
 
+/**
+ * Index switch for every /locations/{city}/{service} page.
+ *
+ * false (2026-12-17): pages stay live and linked, but emit noindex,follow and
+ * are left out of the sitemap. Semrush (Nov 2026, US): 40 pages, 9 rank in the
+ * top 100, about 2 visits a month combined. None has a clinical reviewer, and
+ * several outrank the condition hubs they duplicate (schizophrenia, meth). The
+ * first ranking drop landed as the November 2026 core update finished.
+ *
+ * Set to true to put all of them back in the index; nothing else changes.
+ */
+export const LOCATION_SERVICES_INDEXABLE = false;
+
 export interface LocationServiceCity {
   /** Folder slug under src/app/locations. */
   slug: string;

@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { teamMembers } from "@/data/team-data";
 import { blogPosts } from "@/lib/blog";
 import routeLastmodJson from "@/data/route-lastmod.json";
-import { locationServices } from "@/data/location-services";
+import { locationServices, LOCATION_SERVICES_INDEXABLE } from "@/data/location-services";
 
 const SITE_URL = "https://desertrecoverycenters.com";
 
@@ -129,8 +129,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Location Service pages (/locations/{city}/{service}) — generated from
   // the data module so each monthly batch appears automatically once its
-  // entry exists.
-  for (const service of locationServices) {
+  // entry exists. Left out while LOCATION_SERVICES_INDEXABLE is false: a
+  // sitemap must not list noindexed URLs.
+  for (const service of LOCATION_SERVICES_INDEXABLE ? locationServices : []) {
     routes.push({
       path: service.path,
       priority: 0.7,
