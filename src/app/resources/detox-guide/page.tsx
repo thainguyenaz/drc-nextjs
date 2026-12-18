@@ -294,7 +294,7 @@ export default function DetoxGuidePage() {
               {[
                 {
                   title: "Physician-Led Detox",
-                  desc: "We refer clients only to detox facilities with physician-led medical oversight: a medical director directing all detox protocols, registered nurses providing 24/7 bedside monitoring, and every medication decision made by a physician. We verify these standards before placing any DRC client.",
+                  desc: "Look for a detox facility with physician-led medical oversight: a medical director directing detox protocols, registered nurses providing 24/7 bedside monitoring, and every medication decision made by a physician.",
                 },
                 {
                   title: "Individualized Medication Protocols",

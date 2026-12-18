@@ -110,9 +110,10 @@ export default function DetoxPage() {
                 Why Medical Detox Matters
               </h2>
               <p className="text-forest leading-relaxed text-lg mb-4">
-                <strong>DRC does not provide detox.</strong> Our admissions
-                team helps people find medically supervised detox and plans
-                the transition into DRC&apos;s residential, PHP, or IOP care.
+                <strong>DRC does not provide detox.</strong> Medically supervised
+                detox happens first at an independent medical facility;
+                DRC&apos;s residential, PHP, or IOP care can begin once it is
+                complete.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">
                 Medical detox is the safest path to begin recovery from alcohol, opioid, or benzodiazepine dependence. Withdrawal from these substances can produce seizures, dangerous blood-pressure changes, and life-threatening complications when attempted without supervision.
