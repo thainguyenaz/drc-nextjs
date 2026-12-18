@@ -93,6 +93,9 @@ export default function PhoenixLivingPage() {
               <p className="text-forest text-sm leading-relaxed">
                 <strong>This is a housing property, not a treatment facility.</strong> All clinical treatment is provided at our{" "}
                 <Link href="/locations/phoenix-php-iop" className="text-gold font-semibold hover:underline">Phoenix PHP/IOP Center</Link> at 4160 N. 108th Ave. This sober living property provides the supportive environment between sessions.
+                {" "}Looking for live-in treatment instead? See{" "}
+                <Link href="/levels-of-care/residential-treatment" className="text-gold font-semibold hover:underline">residential treatment near Phoenix</Link>{" "}
+                for adults at our Glendale and Scottsdale homes.
               </p>
             </div>
 

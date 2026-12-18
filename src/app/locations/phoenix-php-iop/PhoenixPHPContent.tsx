@@ -446,9 +446,11 @@ export default function PhoenixPHPContent({
                 className="bg-cream border border-gold/30 rounded-xl p-6"
               >
                 <p className="text-forest text-sm leading-relaxed">
-                  <strong>Looking for residential treatment?</strong> Our Phoenix location specializes in PHP, IOP, OP, and TMS therapy. For full residential care, see our{" "}
-                  <Link href="/locations/glendale" className="text-gold font-semibold hover:underline">Glendale</Link> and{" "}
-                  <Link href="/locations/scottsdale" className="text-gold font-semibold hover:underline">Scottsdale</Link> campuses. If you need{" "}
+                  <strong>Looking for residential treatment?</strong> Our Phoenix location specializes in PHP, IOP, OP, and TMS therapy. For full residential care, see{" "}
+                  <Link href="/levels-of-care/residential-treatment" className="text-gold font-semibold hover:underline">residential treatment near Phoenix</Link>{" "}
+                  at our{" "}
+                  <Link href="/locations/glendale" className="text-gold font-semibold hover:underline">Glendale</Link> (men) and{" "}
+                  <Link href="/locations/scottsdale" className="text-gold font-semibold hover:underline">Scottsdale</Link> (women) homes. If you need{" "}
                   <Link href="/levels-of-care/detox" className="text-gold font-semibold hover:underline">medical detox</Link>{" "}
                   before starting treatment, our team coordinates it through trusted partner facilities first.
                 </p>
