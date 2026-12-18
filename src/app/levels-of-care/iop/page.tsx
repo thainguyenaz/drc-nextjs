@@ -362,8 +362,8 @@ export default function IOPPage() {
                 It is one step in a coordinated continuum of care that
                 supports you from the most intensive levels of treatment
                 through to independent recovery. The typical pathway begins
-                with medically supervised detox at a trusted partner
-                facility, then continues at Desert Recovery Centers with
+                with medically supervised detox at an independent medical
+                facility when needed, then continues at Desert Recovery Centers with
                 residential treatment, PHP, IOP, and outpatient aftercare.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">

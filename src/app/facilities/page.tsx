@@ -141,9 +141,9 @@ export default function FacilitiesPage() {
                 programs in Glendale and Scottsdale each maintain a strict
                 10-bed maximum, and our Phoenix outpatient center provides PHP
                 and IOP and is home to the only integrated NeuroStar TMS program
-                in west Phoenix, provided on-site by Desert TMS LLC. Before residential care, DRC coordinates{" "}
-                <Link href="/levels-of-care/detox" className="text-gold font-semibold hover:underline">medical detox</Link>{" "}
-                through trusted partner providers for clients who need it.
+                in west Phoenix, provided on-site by Desert TMS LLC. DRC does not provide{" "}
+                <Link href="/levels-of-care/detox" className="text-gold font-semibold hover:underline">medical detox</Link>;
+                clients who need it complete detox at an independent facility before residential care.
               </p>
             </AnimatedSection>
           </div>

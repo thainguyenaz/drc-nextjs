@@ -49,7 +49,7 @@ export default function AlcoholAddictionPage() {
       <PageHero
         eyebrow="Addiction Treatment"
         title="Alcohol Addiction Treatment in Arizona"
-        description="Coordinated medical detox and comprehensive care for alcohol use disorder, because you deserve more than white-knuckling your way through another day."
+        description="Residential and outpatient care for alcohol use disorder, because you deserve more than white-knuckling your way through another day."
         bgImage="/images/general/DRC-ADDICTION.jpg"
       />
       <section className="py-16 md:py-24 bg-white">
@@ -107,7 +107,7 @@ export default function AlcoholAddictionPage() {
               {[
                 {
                   title: "Medically Supervised Detox",
-                  desc: "We coordinate your medically supervised detox at a trusted partner facility, where the medical team provides 24/7 monitoring and medications to manage withdrawal safely. Once you are stabilized, you transition directly to Desert Recovery Centers for residential treatment.",
+                  desc: "Alcohol withdrawal can be dangerous, so detox happens first at an independent medical detox facility with 24/7 monitoring and medications. DRC does not provide detox. Once you are stabilized, residential treatment at Desert Recovery Centers can begin.",
                 },
                 {
                   title: "Medication-Assisted Treatment",
@@ -171,12 +171,12 @@ export default function AlcoholAddictionPage() {
           {
             question: "What is alcohol addiction treatment at Desert Recovery Centers?",
             answer:
-              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona coordinating medically supervised detox through partner facilities, with residential care and outpatient programs for alcohol use disorder at our locations. With just 10 beds per facility, every client receives individualized attention from doctoral-level clinicians.",
+              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona providing residential care and outpatient programs for alcohol use disorder at our locations. DRC does not provide detox; care begins after detox at an independent medical facility. With just 10 beds per facility, every client receives individualized attention from doctoral-level clinicians.",
           },
           {
             question: "How does Desert Recovery Centers treat alcohol addiction?",
             answer:
-              "Treatment includes medically supervised detox via partner facility, MAT using naltrexone and acamprosate, individual and group therapy (CBT, DBT, motivational interviewing), and dual diagnosis care for co-occurring mental health conditions.",
+              "Treatment at DRC begins after any needed medical detox, which takes place at an independent facility, and includes MAT using naltrexone and acamprosate, individual and group therapy (CBT, DBT, motivational interviewing), and dual diagnosis care for co-occurring mental health conditions.",
           },
           {
             question: "Does Desert Recovery Centers accept insurance for alcohol rehab?",

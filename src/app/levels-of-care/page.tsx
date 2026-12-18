@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What are the different levels of addiction treatment?",
-    a: "Addiction treatment is organized into a continuum of care with progressively less intensive levels. The primary levels, from most to least intensive, are: medical detoxification (medically supervised withdrawal management), residential treatment (24-hour inpatient care), partial hospitalization (PHP, full-day outpatient programming), intensive outpatient (IOP, several hours per day, several days per week), standard outpatient therapy (weekly sessions), and aftercare or alumni support. Desert Recovery Centers coordinates medical detox through trusted partner facilities, then provides residential, PHP, IOP, outpatient, and aftercare programming at our Arizona locations, guiding each client through the continuum based on their individual clinical needs.",
+    a: "Addiction treatment is organized into a continuum of care with progressively less intensive levels. The primary levels, from most to least intensive, are: medical detoxification (medically supervised withdrawal management), residential treatment (24-hour inpatient care), partial hospitalization (PHP, full-day outpatient programming), intensive outpatient (IOP, several hours per day, several days per week), standard outpatient therapy (weekly sessions), and aftercare or alumni support. Desert Recovery Centers does not provide medical detox; detox happens at an independent facilities, then provides residential, PHP, IOP, outpatient, and aftercare programming at our Arizona locations, guiding each client through the continuum based on their individual clinical needs.",
   },
   {
     q: "What is the difference between PHP and IOP?",
@@ -128,7 +128,7 @@ export default function LevelsOfCarePage() {
           "@type": "MedicalTherapy",
           name: "Addiction Treatment Continuum of Care",
           description:
-            "A full range of addiction and mental health treatment levels including coordinated medical detox at partner facilities, residential treatment, partial hospitalization, intensive outpatient, outpatient therapy, and aftercare.",
+            "A full range of addiction and mental health treatment levels including residential treatment, partial hospitalization, intensive outpatient, outpatient therapy, and aftercare.",
         }}
       />
       <Navigation />
@@ -138,7 +138,7 @@ export default function LevelsOfCarePage() {
       <PageHero
         eyebrow="Treatment Continuum"
         title="Levels of Care at Desert Recovery Centers"
-        description="A complete continuum of addiction and mental health treatment, from detox coordination through aftercare, guided by your individual clinical needs."
+        description="A continuum of addiction and mental health treatment, from residential care through aftercare, guided by your individual clinical needs."
         bgImage="/images/general/DRC-ADDICTION.jpg"
       />
 
@@ -170,11 +170,11 @@ export default function LevelsOfCarePage() {
                 independence.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">
-                Desert Recovery Centers coordinates the full continuum of
-                care. We coordinate medically supervised detox through
-                trusted partner facilities, then provide residential
-                treatment, PHP, IOP, outpatient therapy, and aftercare at
-                our Arizona locations. After detox, you move through your
+                Desert Recovery Centers provides residential treatment, PHP,
+                IOP, outpatient therapy, and aftercare at our Arizona
+                locations. We do not provide detox; when it is needed,
+                medically supervised detox happens first at an independent
+                facility. After detox, you move through your
                 residential and outpatient stages within a single treatment
                 system, with the same DRC clinical team guiding your care
                 across every level beyond detox.
@@ -328,8 +328,8 @@ export default function LevelsOfCarePage() {
             <div className="space-y-4">
               {[
                 {
-                  title: "Seamless Detox-to-Residential Coordination",
-                  desc: "We coordinate your medically supervised detox at a trusted partner facility, then manage the warm handoff into our residential program. You arrive at Desert Recovery Centers with your detox already complete and your treatment plan already in motion, ready to start residential care without delays or duplicate intakes.",
+                  title: "Starting Treatment After Detox",
+                  desc: "Medical detox happens first at an independent detox facility; DRC does not provide detox. Clients arrive at Desert Recovery Centers with detox complete, ready to start residential care.",
                 },
                 {
                   title: "Clinical Continuity",
@@ -417,7 +417,7 @@ export default function LevelsOfCarePage() {
             question:
               "What levels of care does Desert Recovery Centers offer?",
             answer:
-              "Desert Recovery Centers (a Joint Commission accredited luxury treatment center in Arizona) coordinates medically supervised detox through trusted partner facilities, then provides residential treatment (10-bed max per facility), partial hospitalization (PHP), intensive outpatient (IOP), outpatient therapy, and aftercare/alumni support at our Arizona locations. Clients are guided through each level based on individual clinical progress.",
+              "Desert Recovery Centers (a Joint Commission accredited luxury treatment center in Arizona) provides residential treatment (10-bed max per facility) after detox at an independent medical facility, partial hospitalization (PHP), intensive outpatient (IOP), outpatient therapy, and aftercare/alumni support at our Arizona locations. Clients are guided through each level based on individual clinical progress.",
           },
           {
             question:

@@ -43,7 +43,7 @@ export default function AddictionTreatmentPage() {
       <PageHero
         eyebrow="Addiction Treatment"
         title="Addiction Treatment Programs in Arizona"
-        description="From detox coordination through long-term recovery support, our addiction programs are built on science, guided by compassion."
+        description="From residential care through long-term recovery support, our addiction programs are built on science, guided by compassion."
         bgImage="/images/general/DRC-ADDICTION.jpg"
       />
       <section className="py-16 md:py-24 bg-white">
@@ -52,7 +52,7 @@ export default function AddictionTreatmentPage() {
             <div className="flex-1">
             <AnimatedSection>
               <p className="text-gray-600 leading-relaxed text-lg">
-                Addiction is a chronic medical condition that requires specialized, evidence-based treatment. Desert Recovery Centers coordinates medically supervised detox through trusted partner facilities, then provides residential treatment, partial hospitalization (PHP), intensive outpatient (IOP), and aftercare planning at our Arizona locations.
+                Addiction is a chronic medical condition that requires specialized, evidence-based treatment. After medically supervised detox at an independent facility, Desert Recovery Centers provides residential treatment, partial hospitalization (PHP), intensive outpatient (IOP), and aftercare planning at our Arizona locations.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mt-4">
                 Our Medication-Assisted Treatment (MAT) program utilizes FDA-approved medications including Suboxone, Vivitrol, and naltrexone alongside behavioral therapies for optimal recovery outcomes.

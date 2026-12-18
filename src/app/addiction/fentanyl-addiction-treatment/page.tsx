@@ -60,7 +60,7 @@ export default function FentanylAddictionPage() {
               You know how dangerous this is. Every time you use, you&apos;re gambling with your life, and you know it. Maybe you started with prescription painkillers, or maybe fentanyl found its way into something else you were using. Either way, your body now depends on one of the most potent opioids in existence, and the withdrawal is so brutal that stopping feels impossible. The fear of getting sick keeps you trapped. You&apos;re not choosing this anymore. Your brain chemistry is.
             </p>
             <p className="text-gray-600 leading-relaxed text-lg mt-4">
-              At Desert Recovery Centers, we specialize in fentanyl addiction treatment, coordinating medically supervised detox protocols through partner facilities designed specifically for synthetic opioid dependence. Our residential team understands the intensity of fentanyl withdrawal and uses evidence-based interventions to keep you safe and as comfortable as possible through the process.
+              At Desert Recovery Centers, we specialize in fentanyl addiction treatment. Medically supervised detox comes first, at an independent medical detox facility; DRC does not provide detox. Our residential team understands what fentanyl withdrawal takes out of a person and uses evidence-based care once treatment begins.
             </p>
 
             <h2 className="font-display text-2xl text-forest font-semibold mt-10 mb-4">
@@ -107,7 +107,7 @@ export default function FentanylAddictionPage() {
               {[
                 {
                   title: "Medically Supervised Detox",
-                  desc: "We coordinate medically supervised detox at a trusted partner facility, where round-the-clock monitoring and comfort medications manage fentanyl withdrawal safely using protocols designed for synthetic opioid detoxification. You then transition to Desert Recovery Centers for residential care.",
+                  desc: "Fentanyl detox happens at an independent medical detox facility, where round-the-clock monitoring and comfort medications manage withdrawal using protocols for synthetic opioids. DRC does not provide detox; residential care at Desert Recovery Centers follows.",
                 },
                 {
                   title: "Medication-Assisted Treatment (MAT)",
@@ -165,12 +165,12 @@ export default function FentanylAddictionPage() {
           {
             question: "What is fentanyl addiction treatment at Desert Recovery Centers?",
             answer:
-              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona specializing in fentanyl and synthetic opioid addiction treatment. With just 10 beds per residential facility, clients receive medically supervised detox via partner facility with protocols designed specifically for synthetic opioid dependence, alongside personalized care from doctoral-level clinicians.",
+              "Desert Recovery Centers is a Joint Commission accredited luxury treatment center in Arizona specializing in fentanyl and synthetic opioid addiction treatment. With just 10 beds per residential facility, clients receive personalized care from doctoral-level clinicians after completing medical detox at an independent facility.",
           },
           {
             question: "How does Desert Recovery Centers treat fentanyl addiction?",
             answer:
-              "Treatment includes medically supervised detox via partner facility, MAT with Suboxone and Vivitrol, trauma-informed therapy including EMDR and somatic experiencing, and dual diagnosis care for co-occurring mental health conditions.",
+              "Treatment at DRC begins after medical detox at an independent facility and includes MAT with Suboxone and Vivitrol, trauma-informed therapy including EMDR and somatic experiencing, and dual diagnosis care for co-occurring mental health conditions.",
           },
           {
             question: "Does Desert Recovery Centers accept insurance for fentanyl rehab?",

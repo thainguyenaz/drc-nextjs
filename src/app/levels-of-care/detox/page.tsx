@@ -15,21 +15,21 @@ import AnimatedSection from "@/components/animated/AnimatedSection";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drug & Alcohol Detox in Arizona | Desert Recovery Centers",
+  title: "Drug & Alcohol Detox in Arizona: What to Expect | Desert Recovery Centers",
   description:
-    "Drug and alcohol detox in Arizona, coordinated through Desert Recovery Centers. We partner with trusted medical detox providers for safe withdrawal management before transition to our residential treatment program.",
+    "What drug and alcohol detox involves, how long it takes, and why it matters. Desert Recovery Centers does not provide detox; our residential, PHP, and IOP care begins after detox is complete.",
   alternates: {
     canonical: "https://desertrecoverycenters.com/levels-of-care/detox",
   },
   openGraph: {
-    title: "Drug & Alcohol Detox in Arizona | Desert Recovery Centers",
+    title: "Drug & Alcohol Detox in Arizona: What to Expect | Desert Recovery Centers",
     description:
-      "Drug and alcohol detox in Arizona, coordinated through Desert Recovery Centers. We partner with trusted medical detox providers for safe withdrawal management before transition to our residential treatment program.",
+      "What drug and alcohol detox involves, how long it takes, and why it matters. Desert Recovery Centers does not provide detox; our residential, PHP, and IOP care begins after detox is complete.",
     url: "https://desertrecoverycenters.com/levels-of-care/detox",
     images: [
       {
         url: "https://desertrecoverycenters.com/images/scottsdale/DRC-DRONE-SCOTTSDALE-08-01-2024-August-01-202400006-2.jpg",
-        alt: "Drug & Alcohol Detox in Arizona | Desert Recovery Centers",
+        alt: "Drug & Alcohol Detox in Arizona: What to Expect | Desert Recovery Centers",
       },
     ],
   },
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is drug and alcohol detox?",
-    a: "Drug and alcohol detox is the medically supervised process of safely clearing substances from the body while managing withdrawal symptoms. Desert Recovery Centers coordinates detox through trusted medical detox partners — facilities staffed with physicians, nurses, and evidence-based withdrawal protocols. Once detox is complete, you transition into residential treatment with our clinical team, where the deeper therapeutic work begins.",
+    a: "Drug and alcohol detox is the medically supervised process of safely clearing substances from the body while managing withdrawal symptoms. It takes place at a medical detox facility staffed with physicians, nurses, and evidence-based withdrawal protocols. Desert Recovery Centers does not provide detox. Once detox is complete, treatment at DRC can begin, where the deeper therapeutic work happens.",
   },
   {
     q: "How long does detox take?",
-    a: "The duration of detox varies depending on the substance, the severity of dependence, your overall health, and your individual physiology. Alcohol detox typically takes 5 to 7 days, while opioid detox may range from 5 to 10 days. Benzodiazepine detox can take longer due to the need for a gradual taper. Stimulant withdrawal, while generally less medically dangerous, may involve an extended period of fatigue and mood instability. Your detox partner facility's clinical team continuously monitors your progress and adjusts the protocol accordingly. Once you are medically stable, you transition to Desert Recovery Centers to begin residential treatment.",
+    a: "The duration of detox varies depending on the substance, the severity of dependence, your overall health, and your individual physiology. Alcohol detox typically takes 5 to 7 days, while opioid detox may range from 5 to 10 days. Benzodiazepine detox can take longer due to the need for a gradual taper. Stimulant withdrawal, while generally less medically dangerous, may involve an extended period of fatigue and mood instability. The detox facility's clinical team monitors progress and adjusts the protocol accordingly. Once you are medically stable, you can begin residential treatment at Desert Recovery Centers.",
   },
   {
     q: "Is detox safe?",
-    a: "When conducted under proper medical supervision, detox is safe. Attempting to detox on your own, particularly from alcohol or benzodiazepines, can be medically dangerous and in some cases life-threatening. Our medical detox partners use established clinical protocols, continuous vital-sign monitoring, and FDA-approved medications to manage withdrawal symptoms and reduce medical risk. After detox, our clinical team at Desert Recovery Centers continues care through medication management and ongoing psychiatric support.",
+    a: "When conducted under proper medical supervision, detox is safe. Attempting to detox on your own, particularly from alcohol or benzodiazepines, can be medically dangerous and in some cases life-threatening. Licensed medical detox facilities use established clinical protocols, continuous vital-sign monitoring, and FDA-approved medications to manage withdrawal symptoms and reduce medical risk. After detox, the clinical team at Desert Recovery Centers provides medication management and ongoing psychiatric support.",
   },
   {
     q: "Does insurance cover detox in Arizona?",
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "What happens after detox?",
-    a: "Detox alone is not treatment — it is the first step. After completing detox at a partner facility, most clients transition directly into Desert Recovery Centers for residential treatment, where they receive individual therapy, group counseling, psychiatric care, and holistic wellness programming. This seamless transition eliminates the gap between detox and treatment that often leads to relapse. Our DRC clinical team coordinates with your detox partner's care team during the detox phase so you can move into the next phase of care without delay.",
+    a: "Detox alone is not treatment; it is the first step. After detox at a medical detox facility, many clients begin residential treatment at Desert Recovery Centers, where they receive individual therapy, group counseling, psychiatric care, and holistic wellness programming. Moving into treatment soon after detox matters, because the gap between detox and treatment is when relapse risk is high.",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function DetoxPage() {
       <PageHero
         eyebrow="Levels of Care"
         title="Drug and Alcohol Detox in Arizona"
-        description="Drug and alcohol detox in Arizona, coordinated through Desert Recovery Centers. We partner with trusted medical detox providers to ensure your withdrawal is safely managed before you transition into residential treatment with our clinical team."
+        description="What medical detox involves and why it comes first. Desert Recovery Centers does not provide detox; our residential, PHP, and IOP care begins once detox is complete."
         bgImage="/images/general/DRC-TREATMENTS.jpg"
       />
 
@@ -118,7 +118,7 @@ export default function DetoxPage() {
                 Medical detox is the safest path to begin recovery from alcohol, opioid, or benzodiazepine dependence. Withdrawal from these substances can produce seizures, dangerous blood-pressure changes, and life-threatening complications when attempted without supervision.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">
-                That&apos;s why Desert Recovery Centers coordinates every client&apos;s detox through trusted medical detox partners — facilities equipped with 24/7 nursing, physician oversight, and FDA-approved medications to manage withdrawal safely.
+                That&apos;s why detox belongs in a medical detox facility with 24/7 nursing, physician oversight, and FDA-approved medications to manage withdrawal safely. Desert Recovery Centers does not provide detox; our care begins after it.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg">
                 Once detox is complete, you transition into residential treatment at our Glendale or Scottsdale facility, or outpatient care at our Phoenix center, where the deeper therapeutic work begins.
@@ -139,7 +139,7 @@ export default function DetoxPage() {
               What to Expect During Medical Detox
             </h2>
             <p className="text-gray-600 leading-relaxed mb-6">
-              From the moment you arrive at the partner detox facility, the medical team works to ensure you feel safe, informed, and supported. Here is what the detox process typically looks like at our medical detox partners:
+              From the moment you arrive at a medical detox facility, the medical team works to keep you safe, informed, and supported. Here is what the detox process typically looks like:
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               {[
@@ -183,7 +183,7 @@ export default function DetoxPage() {
               </h2>
               <p className="text-gray-600 leading-relaxed text-lg mb-6">
                 Every substance has a unique withdrawal profile. The medical
-                team at your detox partner facility tailors your detox
+                team at the detox facility tailors your detox
                 protocol to the specific substance or combination of
                 substances involved.
               </p>
@@ -191,23 +191,23 @@ export default function DetoxPage() {
                 {[
                   {
                     title: "Alcohol Detox",
-                    desc: "Alcohol withdrawal can produce symptoms ranging from tremors, anxiety, and insomnia to severe complications like seizures and delirium tremens. At your medical detox partner facility, the clinical team uses evidence-based protocols — including symptom-triggered benzodiazepine therapy when clinically indicated — to manage alcohol withdrawal safely. Typical alcohol detox lasts 5 to 7 days under continuous medical monitoring at the partner facility, with vital signs assessed regularly to keep you stable and comfortable.",
+                    desc: "Alcohol withdrawal can produce symptoms ranging from tremors, anxiety, and insomnia to severe complications like seizures and delirium tremens. Medical detox teams use evidence-based protocols, including symptom-triggered benzodiazepine therapy when clinically indicated, to manage alcohol withdrawal safely. Typical alcohol detox lasts 5 to 7 days under continuous medical monitoring, with vital signs assessed regularly.",
                   },
                   {
                     title: "Opioid Detox",
-                    desc: "Withdrawal from opioids — including prescription painkillers, heroin, and fentanyl — produces intense physical discomfort including muscle aches, nausea, sweating, and insomnia. The medical team at your detox partner facility uses medication-assisted protocols, including buprenorphine or methadone where clinically indicated, to manage withdrawal symptoms and support transition into long-term treatment. Opioid detox typically lasts 5 to 10 days.",
+                    desc: "Withdrawal from opioids, including prescription painkillers, heroin, and fentanyl, produces intense physical discomfort including muscle aches, nausea, sweating, and insomnia. Medical detox teams use medication-assisted protocols, including buprenorphine or methadone where clinically indicated, to manage withdrawal symptoms and support transition into long-term treatment. Opioid detox typically lasts 5 to 10 days.",
                   },
                   {
                     title: "Benzodiazepine Detox",
-                    desc: "Benzodiazepine withdrawal requires a careful, gradual taper supervised by a physician due to the risk of seizures with abrupt discontinuation. Our partner detox facilities specialize in managing these complex cases — their clinical team develops individualized taper schedules, monitors vital signs, and adjusts medication dosages over the appropriate timeframe.",
+                    desc: "Benzodiazepine withdrawal requires a careful, gradual taper supervised by a physician due to the risk of seizures with abrupt discontinuation. A medical detox team develops an individualized taper schedule, monitors vital signs, and adjusts medication dosages over the appropriate timeframe.",
                   },
                   {
                     title: "Stimulant Detox",
-                    desc: "Withdrawal from stimulants such as cocaine and methamphetamine is characterized by fatigue, depression, increased appetite, and intense cravings rather than the acute medical risks seen with alcohol or benzodiazepines. Your detox partner facility's clinical team provides supportive care, psychiatric monitoring, and nutritional support to help you through this period. Once stabilized, you transition to Desert Recovery Centers for residential treatment, where the deeper therapeutic work for stimulant addiction begins.",
+                    desc: "Withdrawal from stimulants such as cocaine and methamphetamine is characterized by fatigue, depression, increased appetite, and intense cravings rather than the acute medical risks seen with alcohol or benzodiazepines. Supportive care, psychiatric monitoring, and nutritional support help people through this period. Once stabilized, residential treatment at Desert Recovery Centers is where the deeper therapeutic work for stimulant addiction begins.",
                   },
                   {
                     title: "Polysubstance Detox",
-                    desc: "Polysubstance dependence requires careful coordination of withdrawal management for each substance involved. Our partner detox facilities have physicians experienced in managing complex polysubstance detox cases, with the clinical expertise to safely sequence and monitor multi-substance withdrawal.",
+                    desc: "Polysubstance dependence requires careful coordination of withdrawal management for each substance involved. Physicians experienced in polysubstance detox sequence and monitor multi-substance withdrawal so each part is managed safely.",
                   },
                 ].map((item, i) => (
                   <div key={i} className="border-l-2 border-gold/40 pl-6">
@@ -236,29 +236,29 @@ export default function DetoxPage() {
               Medical Support During Medical Detox
             </h2>
             <p className="text-gray-600 leading-relaxed text-lg mb-6">
-              The medical detox partners we work with provide a level of medical oversight that reflects a shared commitment to client safety and comfort.
+              A licensed medical detox facility should provide this level of medical oversight.
             </p>
             <div className="space-y-4">
               {[
                 {
                   title: "Physician-Led Protocols",
-                  desc: "Every detox protocol at the partner detox facility is designed and supervised by a licensed physician with experience in addiction medicine. The physician evaluates you upon admission, oversees your medication regimen, and makes daily adjustments based on your symptom progression.",
+                  desc: "A detox protocol should be designed and supervised by a licensed physician with experience in addiction medicine. The physician evaluates you on admission, oversees your medication regimen, and makes daily adjustments based on your symptoms.",
                 },
                 {
                   title: "24/7 Nursing Care",
-                  desc: "Registered nurses at the partner detox facility are on-site around the clock during your detox. They monitor your vital signs, administer medications, assess your comfort level, and escalate any concerns to the supervising physician immediately.",
+                  desc: "Registered nurses should be on-site around the clock during detox. They monitor your vital signs, administer medications, assess your comfort level, and escalate any concerns to the supervising physician immediately.",
                 },
                 {
                   title: "Psychiatric Assessment",
-                  desc: "Many people entering detox also experience depression, anxiety, trauma, or other mental health conditions. The partner detox facility&apos;s psychiatric team conducts evaluations during the detox phase so that these conditions can be flagged for the DRC clinical team to address from the very beginning of residential treatment.",
+                  desc: "Many people entering detox also experience depression, anxiety, trauma, or other mental health conditions. Psychiatric evaluation during detox helps identify these conditions so they can be addressed from the start of treatment.",
                 },
                 {
                   title: "Comfort-Focused Environment",
-                  desc: "Our medical detox partners offer comfortable residential or sub-acute medical settings, not chaotic hospital wards. You have access to private or semi-private rooms and a calm environment designed to support the healing process from the first day.",
+                  desc: "Many medical detox facilities offer residential or sub-acute medical settings rather than hospital wards, with private or semi-private rooms and a calm environment.",
                 },
                 {
                   title: "Seamless Treatment Transition",
-                  desc: "Because DRC coordinates the entire detox-to-residential handoff, there is no gap between completing detox at the partner facility and beginning therapy at Desert Recovery Centers. Our DRC clinical team begins developing your treatment plan during the detox phase so you transition directly into the next phase of care.",
+                  desc: "The days right after detox carry high relapse risk, so it helps to have the next level of care lined up before detox ends. Desert Recovery Centers&apos; admissions team can talk with you about residential, PHP, or IOP care while you plan.",
                 },
               ].map((item, i) => (
                 <div
@@ -303,7 +303,7 @@ export default function DetoxPage() {
                 by the supervising physician at the detox facility.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">
-                At your medical detox partner facility, the clinical team
+                At a medical detox facility, the clinical team
                 assesses your progress daily and adjusts your protocol to
                 match your body&apos;s response. Detox is not rushed — the
                 goal is a safe, thorough withdrawal process that positions
@@ -355,7 +355,7 @@ export default function DetoxPage() {
                 >
                   residential treatment
                 </Link>
-                {" "}at DRC. Our DRC clinical team coordinates with your detox partner&apos;s care team to plan your residential treatment so the transition into DRC is seamless. You move from medical stabilization to active therapy without missing a day.
+                {" "}at DRC. Starting treatment soon after medical stabilization keeps the momentum detox creates.
               </p>
               <p className="text-gray-600 leading-relaxed text-lg mb-4">
                 In residential treatment, you will engage in individual
@@ -427,8 +427,8 @@ export default function DetoxPage() {
                   desc: "BridgeWork is a proprietary clinician-led program developed in-house at Desert Recovery Centers. It provides in-the-moment coaching by a clinician to help clients practice and internalize CBT, DBT, trauma processing, and coping skills under real-world pressure.",
                 },
                 {
-                  title: "Coordinated Detox-to-Residential Handoff",
-                  desc: "Our admissions team coordinates the entire process — from intake at a trusted detox partner through transition into DRC residential treatment. There is no waiting period or gap; the transition is planned during detox so you move directly into the next phase of care.",
+                  title: "Planning What Comes After Detox",
+                  desc: "Our admissions team can verify your benefits and answer questions about residential, PHP, and IOP care so you know what comes after detox.",
                 },
               ].map((item, i) => (
                 <div
@@ -454,19 +454,19 @@ export default function DetoxPage() {
           {
             question: "Does DRC offer medical detox?",
             answer:
-              "Desert Recovery Centers coordinates medical detox through trusted medical detox partner facilities. Detox itself is performed at a partner facility staffed with physicians and 24/7 nursing. Once detox is complete, clients transition directly into DRC's residential treatment program for the next phase of care.",
+              "Desert Recovery Centers does not provide medical detox. Detox is performed at an independent medical detox facility staffed with physicians and 24/7 nursing. Once detox is complete, clients can begin DRC's residential treatment program.",
           },
           {
             question:
               "What detox services are provided at Desert Recovery Centers?",
             answer:
-              "DRC does not perform medical detox on-site. Instead, we coordinate detox through partnered medical detox facilities equipped to safely manage withdrawal, then receive clients into our residential treatment program for therapy, medication management, and long-term recovery work.",
+              "DRC does not provide medical detox. Detox happens at an independent medical detox facility equipped to manage withdrawal safely. DRC's residential treatment program then provides therapy, medication management, and long-term recovery work.",
           },
           {
             question:
               "Will I detox at the same place I do residential treatment?",
             answer:
-              "No. Detox is performed at one of our partner medical detox facilities, then you transition to a Desert Recovery Centers residential location (Glendale or Scottsdale) for residential treatment. Our admissions team coordinates the entire process so the handoff is seamless.",
+              "No. Detox is performed at an independent medical detox facility. After detox, residential treatment is available at Desert Recovery Centers in Glendale (men) and Scottsdale (women).",
           },
         ]}
       />

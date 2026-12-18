@@ -450,7 +450,7 @@ export default function PhoenixPHPContent({
                   <Link href="/locations/glendale" className="text-gold font-semibold hover:underline">Glendale</Link> and{" "}
                   <Link href="/locations/scottsdale" className="text-gold font-semibold hover:underline">Scottsdale</Link> campuses. If you need{" "}
                   <Link href="/levels-of-care/detox" className="text-gold font-semibold hover:underline">medical detox</Link>{" "}
-                  before starting treatment, our team coordinates it through trusted partner facilities first.
+                  before starting treatment, that happens first at an independent detox facility; DRC does not provide detox.
                 </p>
               </motion.div>
             </div>
