@@ -10,6 +10,18 @@ import SchemaScript from "@/components/SchemaScript";
 import Breadcrumb from "@/components/Breadcrumb";
 import { getBreadcrumbsFromPathname } from "@/lib/breadcrumbs";
 import Link from "next/link";
+import type { Reviewer } from "@/lib/seo";
+
+/** Content refresh date. Shown on the page and emitted as dateModified. */
+const UPDATED = "2026-12-17";
+const UPDATED_LABEL = "December 17, 2026";
+
+/**
+ * Clinical review record. Leave null until a named clinician has reviewed
+ * this version of the page; the byline and schema reviewedBy follow it.
+ * Example: { reviewer: "nguyen", line: "Clinically reviewed by Dr. An Nguyen, PsyD, Clinical Director", date: "YYYY-MM-DD" }
+ */
+const REVIEW: { reviewer: Exclude<Reviewer, "none">; line: string; date: string } | null = null;
 
 const ConditionFAQ = dynamic(() => import("@/components/ConditionFAQ"));
 const AEOBlock = dynamic(() => import("@/components/AEOBlock"));
@@ -19,29 +31,37 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata: Metadata = {
   title:
-    "Residential Addiction Treatment in Arizona | Desert Recovery Centers",
+    "Inpatient Rehab Near Phoenix, AZ: Residential Treatment | Desert Recovery Centers",
   description:
-    "Luxury residential addiction and mental health treatment in Arizona. 10-bed max facilities, individualized care, evidence-based therapies at Desert Recovery Centers.",
+    "Residential (inpatient) addiction and mental health treatment near Phoenix: men in Glendale, women in Scottsdale, 10 clients max per home. Joint Commission accredited.",
   alternates: {
     canonical:
       "https://desertrecoverycenters.com/levels-of-care/residential-treatment",
   },
   openGraph: {
     title:
-      "Residential Addiction Treatment in Arizona | Desert Recovery Centers",
+      "Inpatient Rehab Near Phoenix, AZ: Residential Treatment | Desert Recovery Centers",
     description:
-      "Luxury residential addiction and mental health treatment in Arizona. 10-bed max facilities, individualized care, evidence-based therapies at Desert Recovery Centers.",
+      "Residential (inpatient) addiction and mental health treatment near Phoenix: men in Glendale, women in Scottsdale, 10 clients max per home. Joint Commission accredited.",
     url: "https://desertrecoverycenters.com/levels-of-care/residential-treatment",
     images: [
       {
         url: "https://desertrecoverycenters.com/images/scottsdale/DRC-DRONE-SCOTTSDALE-08-01-2024-August-01-202400006-2.jpg",
-        alt: "Residential Addiction Treatment in Arizona | Desert Recovery Centers",
+        alt: "Inpatient Rehab Near Phoenix, AZ: Residential Treatment | Desert Recovery Centers",
       },
     ],
   },
 };
 
 const faqs = [
+  {
+    q: "Is residential treatment the same as inpatient rehab?",
+    a: "Yes, in everyday use. Both mean you live at the treatment facility full-time while receiving care. Clinicians sometimes reserve the word inpatient for hospital-based care, but when people search for inpatient rehab they usually mean residential treatment like the programs at Desert Recovery Centers.",
+  },
+  {
+    q: "Where is residential treatment near Phoenix?",
+    a: "Desert Recovery Centers has two residential homes in the Phoenix metro: men's residential at 8105 W Frier Dr in Glendale and women's residential at 23222 N Church Rd in Scottsdale. Each has a maximum of 10 clients. Day and evening programs (PHP and IOP) are at 4160 N 108th Ave in Phoenix.",
+  },
   {
     q: "What is residential addiction treatment?",
     a: "Residential addiction treatment, also called inpatient rehab, is a structured program where you live at the treatment facility full-time while receiving intensive therapeutic care. At Desert Recovery Centers, residential treatment includes individual therapy, group counseling, psychiatric services, medication management, experiential therapies, and holistic wellness programming. The 24-hour structure removes you from the triggers and stressors of daily life so you can focus entirely on recovery.",
@@ -84,9 +104,9 @@ export default function ResidentialTreatmentPage() {
       />
       <MedicalWebPageSchema
         url="/levels-of-care/residential-treatment"
-        name="Residential Addiction Treatment in Arizona | Desert Recovery Centers"
-        dateModified="2026-04-07"
-        reviewer="nguyen"
+        name="Inpatient Rehab Near Phoenix, AZ: Residential Treatment | Desert Recovery Centers"
+        dateModified={UPDATED}
+        reviewer={REVIEW ? REVIEW.reviewer : "none"}
         about={{
           "@type": "MedicalTherapy",
           name: "Residential Addiction Treatment",
@@ -103,7 +123,7 @@ export default function ResidentialTreatmentPage() {
       />
       <PageHero
         eyebrow="Levels of Care"
-        title="Residential Addiction and Mental Health Treatment in Arizona"
+        title="Inpatient and Residential Rehab Near Phoenix, Arizona"
         description="Immersive, individualized treatment in luxury Arizona facilities. Maximum 10 clients per location for truly personalized care."
         bgImage="/images/general/DRC-ADDICTION.jpg"
       />
@@ -112,11 +132,38 @@ export default function ResidentialTreatmentPage() {
       <div className="bg-cream border-b border-gold/20">
         <div className="max-w-container mx-auto px-6 py-3 text-center">
           <p className="text-xs text-sage font-body tracking-wide">
-            Medically reviewed by Dr. An Nguyen, Licensed Clinical
-            Psychologist, Clinical Director, Desert Recovery Centers
+            Updated {UPDATED_LABEL}
+            {REVIEW ? ` · ${REVIEW.line}` : ""}
           </p>
         </div>
       </div>
+
+      {/* Short answer */}
+      <section className="pt-12 md:pt-16 bg-white">
+        <div className="max-w-container mx-auto px-6">
+          <div className="max-w-3xl mx-auto bg-cream rounded-xl border border-gold/20 p-6 md:p-8">
+            <h2 className="font-display text-xl md:text-2xl text-forest font-semibold mb-4">
+              Residential Treatment Near Phoenix at a Glance
+            </h2>
+            <ul className="space-y-2 text-gray-700 leading-relaxed list-disc pl-5">
+              <li>
+                <strong>Two homes in the Phoenix metro:</strong> men&apos;s residential in{" "}
+                <Link href="/locations/glendale" className="text-gold font-semibold hover:underline">Glendale</Link>{" "}
+                (West Valley) and women&apos;s residential in{" "}
+                <Link href="/locations/scottsdale" className="text-gold font-semibold hover:underline">North Scottsdale</Link>.
+              </li>
+              <li><strong>10 clients maximum</strong> per home, with 24/7 clinical support.</li>
+              <li><strong>Typical stay:</strong> 30 to 90 days, set by clinical progress rather than a fixed calendar.</li>
+              <li><strong>Treats</strong> addiction, mental health conditions, and both together (dual diagnosis).</li>
+              <li>
+                <strong>Insurance:</strong> out-of-network with most commercial plans; in-network with TRICARE through TriWest for residential treatment, PHP and IOP at all Desert Recovery Centers locations; cash-pay available.{" "}
+                <Link href="/insurance" className="text-gold font-semibold hover:underline">Verify your benefits</Link>.
+              </li>
+              <li><strong>Accredited</strong> by The Joint Commission.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
       {/* Overview */}
       <section className="py-16 md:py-24 bg-white">
@@ -206,9 +253,46 @@ export default function ResidentialTreatmentPage() {
               >
                 Scottsdale
               </Link>
-              , each maintaining this 10-bed standard. The location that
-              is right for you depends on your clinical needs and the
-              availability at the time of your admission.
+              , each maintaining this 10-bed standard. Glendale serves men
+              and Scottsdale serves women.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Phoenix-area locations */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="max-w-container mx-auto px-6">
+          <div className="max-w-3xl mx-auto">
+            <span className="text-sage font-body text-sm tracking-[0.2em] uppercase font-medium">
+              Locations
+            </span>
+            <h2 className="font-display text-2xl md:text-3xl text-forest font-semibold mt-4 mb-6">
+              Where Is Residential Treatment Near Phoenix?
+            </h2>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              Desert Recovery Centers runs two residential homes in the Phoenix metro area. Each is separated by gender and keeps the same 10-client limit.
+            </p>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-cream rounded-xl p-6 border border-gray-100">
+                <h3 className="font-display text-lg text-forest font-semibold mb-2">
+                  <Link href="/locations/glendale" className="hover:underline">Glendale: Men&apos;s Residential</Link>
+                </h3>
+                <p className="text-gray-600 text-sm leading-relaxed mb-2">8105 W Frier Dr, Glendale, AZ 85303</p>
+                <p className="text-gray-600 text-sm leading-relaxed">West Valley home with a pool, gym, tennis and basketball courts, and private bedrooms.</p>
+              </div>
+              <div className="bg-cream rounded-xl p-6 border border-gray-100">
+                <h3 className="font-display text-lg text-forest font-semibold mb-2">
+                  <Link href="/locations/scottsdale" className="hover:underline">Scottsdale: Women&apos;s Residential</Link>
+                </h3>
+                <p className="text-gray-600 text-sm leading-relaxed mb-2">23222 N Church Rd, Scottsdale, AZ 85255</p>
+                <p className="text-gray-600 text-sm leading-relaxed">North Scottsdale home with mountain views, a pool, gym, and tennis and basketball courts.</p>
+              </div>
+            </div>
+            <p className="text-gray-600 leading-relaxed mt-6">
+              Not ready for, or stepping down from, residential care? Our{" "}
+              <Link href="/locations/phoenix-php-iop" className="text-gold font-semibold hover:underline">Phoenix PHP and IOP center</Link>{" "}
+              at 4160 N 108th Ave offers day and evening programs while you live at home.
             </p>
           </div>
         </div>
